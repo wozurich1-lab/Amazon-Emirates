@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر الإلكترونيات | Electronics Store UAE</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      margin: 0;
+      background: #f8fafc;
+      color: #111;
+    }
+    header {
+      background: #fff;
+      padding: 15px 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    header .logo img {
+      width: 50px;
+      border-radius: 8px;
+    }
+    header .lang {
+      font-size: 16px;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .hero {
+      background: linear-gradient(180deg, #ffffff, #e8f3ff);
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .hero img {
+      width: 80%;
+      max-width: 500px;
+      border-radius: 10px;
+    }
+    .categories, .products {
+      background: #fff;
+      margin: 20px auto;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 20px;
+    }
+    .cats-grid, .products-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .cat, .product {
+      background: #f9fafb;
+      border-radius: 10px;
+      padding: 10px;
+      width: 200px;
+      text-align: center;
+      transition: 0.2s;
+    }
+    .cat:hover, .product:hover {
+      background: #e6f0ff;
+      transform: translateY(-3px);
+    }
+    .cat img, .product img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .product h3 {
+      font-size: 18px;
+      margin: 8px 0 4px;
+    }
+    .price {
+      color: #0070f3;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      color: #555;
+      font-size: 14px;
+      margin-top: 30px;
+      box-shadow: 0 -1px 10px rgba(0,0,0,0.05);
+    }
+    @media (max-width:600px){
+      .cats-grid, .products-grid { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔹 رأس الصفحة -->
+  <header>
+    <div class="logo">
+      <img src="https://via.placeholder.com/50x50?text=E" alt="Logo">
+      <div>
+        <div><strong>متجر الإلكترونيات</strong></div>
+        <small>Electronics Store UAE</small>
+      </div>
+    </div>
+    <div class="lang">العربية | English</div>
+  </header>
+
+  <!-- 🔹 القسم الترحيبي -->
+  <section class="hero">
+    <h1>أحدث الأجهزة الإلكترونية — عروض خاصة في الإمارات 🇦🇪</h1>
+    <p>Explore the latest electronics — Fast delivery across the UAE.</p>
+    <img src="https://via.placeholder.com/600x300?text=Electronics+Showcase" alt="Electronics">
+  </section>
+
+  <!-- 🔹 التصنيفات -->
+  <section class="categories">
+    <h2>التصنيفات | Categories</h2>
+    <div class="cats-grid">
+      <div class="cat">
+        <img src="https://via.placeholder.com/150x100?text=📱" alt="Phones">
+        <h3>هواتف | Phones</h3>
+      </div>
+      <div class="cat">
+        <img src="https://via.placeholder.com/150x100?text=💻" alt="Laptops">
+        <h3>لابتوبات | Laptops</h3>
+      </div>
+      <div class="cat">
+        <img src="https://via.placeholder.com/150x100?text=🎧" alt="Audio">
+        <h3>سماعات | Audio</h3>
+      </div>
+      <div class="cat">
+        <img src="https://via.placeholder.com/150x100?text=📷" alt="Cameras">
+        <h3>كاميرات | Cameras</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 المنتجات -->
+  <section class="products" id="products">
+    <h2>منتجات مختارة | Featured Products</h2>
+    <div class="products-grid">
+      <div class="product">
+        <img src="https://via.placeholder.com/200x150?text=Phone+X1" alt="">
+        <h3>هاتف ذكي X1 | Smartphone X1</h3>
+        <p class="price">AED 1,199</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200x150?text=Laptop+Pro" alt="">
+        <h3>لابتوب برو 14 | Laptop Pro 14</h3>
+        <p class="price">AED 3,599</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200x150?text=Headphones+A2" alt="">
+        <h3>سماعات A2 | Headphones A2</h3>
+        <p class="price">AED 249</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200x150?text=Camera+C100" alt="">
+        <h3>كاميرا C100 | Camera C100</h3>
+        <p class="price">AED 899</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 التذييل -->
+  <footer>
+    © 2025 متجر الإلكترونيات — Electronics Store UAE 🇦🇪<br>
+    📞 +971 50 123 4567 • ✉️ support@example.ae
+  </footer>
+
+</body>
+</html>
